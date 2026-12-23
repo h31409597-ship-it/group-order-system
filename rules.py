@@ -14,6 +14,6 @@ def can_create(people, total_sar):
 def order_status(total_sar):
     if not isinstance(total_sar, (int, float)) or isinstance(total_sar, bool):
         return "on_hold"
-    if total_sar > MIN_TOTAL_SAR:
+    if total_sar >= MIN_TOTAL_SAR:
         return "ready"
     return "on_hold"
