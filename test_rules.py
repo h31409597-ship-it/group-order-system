@@ -1,8 +1,8 @@
 from rules import can_create, order_status
 
 LIMIT_CASES = [
-    ((2, 100), True),    # TC1
-    ((2, 99), False),    # TC2
+    ((2, 100), True),   # TC1
+    ((1, 100), False),  # TC2
 ]
 
 SPECIAL_CASES = [
